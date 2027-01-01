@@ -25,7 +25,6 @@ var CO_ORDERS = [
 window.SKIN_CONFIG = {
   domain: 'cocapn.ai',
   tagline: 'Your co-captain.',
-  forSaleUrl: '#',
   scenario: window.SCENARIO,
   renderExtra: function (root, api) {
     root.innerHTML =

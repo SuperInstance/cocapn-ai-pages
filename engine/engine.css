@@ -22,23 +22,6 @@
 }
 .le-root *, .le-root *::before, .le-root *::after { box-sizing: border-box; }
 
-/* for-sale banner */
-.le-banner {
-  display: flex; align-items: center; gap: .6rem;
-  padding: .55rem 1.2rem;
-  background: var(--le-ink); color: var(--le-bg);
-  font-size: .82rem; letter-spacing: .01em;
-}
-.le-banner-dot {
-  width: .5rem; height: .5rem; border-radius: 50%;
-  background: var(--le-accent); flex: none;
-  animation: le-pulse 2.4s ease-in-out infinite;
-}
-@keyframes le-pulse { 50% { opacity: .35; } }
-.le-banner-cta { margin-left: auto; color: inherit; font-weight: 600; text-decoration: none;
-  border-bottom: 1px solid var(--le-accent); }
-.le-banner-cta:hover { color: var(--le-accent); }
-
 /* header */
 .le-head { padding: 2.2rem 1.2rem 0; max-width: 880px; margin: 0 auto; }
 .le-wordmark { font-size: clamp(1.9rem, 5vw, 3rem); font-weight: 800; letter-spacing: -.02em; }
@@ -52,7 +35,7 @@
 
 /* composer */
 .le-compose-row { display: flex; gap: .6rem; margin-top: .5rem; }
-.le-input { flex: 1; padding: .8rem 1rem; font-size: 1rem; border: 1px solid var(--le-line);
+.le-input { flex: 1; min-width: 0; padding: .8rem 1rem; font-size: 1rem; border: 1px solid var(--le-line);
   border-radius: .6rem; background: var(--le-card); color: var(--le-ink); font-family: inherit; }
 .le-input:focus { outline: 2px solid var(--le-accent); border-color: transparent; }
 .le-btn { padding: .8rem 1.4rem; border: 0; border-radius: .6rem; cursor: pointer;
