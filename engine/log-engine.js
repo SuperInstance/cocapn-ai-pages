@@ -13,7 +13,6 @@
  *   LogEngine.mount(el, {
  *     domain: 'activelog.ai',
  *     tagline: 'The log records, the ledger settles.',
- *     forSaleUrl: '#',            // Afternic listing URL when live
  *     scenario: {
  *       prompt: 'Describe a decision…',
  *       decision: 'Should we ship v2 on Friday?',
@@ -107,7 +106,6 @@
     var bands = opts.bands || DEFAULT_BANDS;
     var adapter = opts.adapter || adapters.precomputed();
     var domain = opts.domain || 'log';
-    var forSaleUrl = opts.forSaleUrl || '#';
 
     var state = {
       factors: [],
@@ -119,11 +117,6 @@
     // ---- chrome -----------------------------------------------------------
     el.classList.add('le-root');
     el.innerHTML =
-      '<div class="le-banner" data-testid="forsale-banner">' +
-        '<span class="le-banner-dot"></span>' +
-        '<span>This domain + working prototype is for sale.</span>' +
-        '<a class="le-banner-cta" data-testid="forsale-link" href="' + esc(forSaleUrl) + '">Make an offer →</a>' +
-      '</div>' +
       '<header class="le-head">' +
         '<div class="le-wordmark" data-testid="wordmark">' + esc(domain) + '</div>' +
         (opts.tagline ? '<div class="le-tagline">' + esc(opts.tagline) + '</div>' : '') +

@@ -47,5 +47,4 @@ li.sk-co-watch .sk-co-text { color: var(--le-muted); }
 
 .sk-co-callout { font-style: italic; color: var(--le-accent);
   border-top: 1px dashed var(--le-line); padding-top: .8rem; }
-.le-banner { background: #0a1420; border-bottom: 1px solid #2a3a4f; }
 .le-btn { font-family: var(--le-font); }
